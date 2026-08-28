@@ -79,32 +79,32 @@ const CONFIG = {
   photos: [
 
     {
-      src: "photos/photo1.jpg",
+      src: "photo1.jpg",
       caption: "The beginning of our beautiful story ❤️"
     },
 
     {
-      src: "photos/photo2.jpg",
+      src: "photo2.jpg",
       caption: "One of my favorite memories with you."
     },
 
     {
-      src: "photos/photo3.jpg",
+      src: "photo3.jpg",
       caption: "A beautiful moment that I will always remember."
     },
 
     {
-      src: "photos/photo4.jpg",
+      src: "photo4.jpg",
       caption: "Just you and me, making another memory."
     },
 
     {
-      src: "photos/photo5.jpg",
+      src: "photo5.jpg",
       caption: "Five years, and still so many moments to cherish."
     },
 
     {
-      src: "photos/photo6.jpg",
+      src: "photo6.jpg",
       caption: "Five years later, still my favorite person. ❤️"
     }
 
