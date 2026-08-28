@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Happy 5th Love Anniversary, Cutipiee ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,300..700&family=Work+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+  <canvas id="fireflies"></canvas>
+
+
+  <!-- MUSIC -->
+
+  <button
+    id="musicToggle"
+    class="music-toggle"
+    aria-label="Toggle music"
+    aria-pressed="false"
+  >
+
+    <svg
+      class="disc"
+      viewBox="0 0 40 40"
+      width="24"
+      height="24"
+      aria-hidden="true"
+    >
+
+      <circle
+        cx="20"
+        cy="20"
+        r="18"
+        fill="#1b1330"
+        stroke="#e8b872"
+        stroke-width="1.5"
+      ></circle>
+
+      <circle
+        cx="20"
+        cy="20"
+        r="6"
+        fill="#e8b872"
+      ></circle>
+
+      <circle
+        cx="20"
+        cy="20"
+        r="2"
+        fill="#1b1330"
+      ></circle>
+
+    </svg>
+
+    <span class="music-label">
+      music
+    </span>
+
+  </button>
+
+
+  <audio
+    id="bgMusic"
+    loop
+    preload="none"
+  >
+
+    <source
+      src="music.mp3"
+      type="audio/mpeg"
+    >
+
+  </audio>
+
+
+
+  <!-- ENVELOPE -->
+
+  <section
+    id="envelopeScreen"
+    class="envelope-screen"
+  >
+
+    <div class="envelope-wrap">
+
+      <div
+        class="envelope"
+        id="envelope"
+      >
+
+        <div class="envelope-back"></div>
+
+
+        <div class="letter-peek">
+
+          <p class="letter-peek-text">
+
+            To
+
+            <span id="peekName">
+              Cutipiee
+            </span>
+
+          </p>
+
+        </div>
+
+
+        <div class="envelope-flap"></div>
+
+
+        <button
+          class="wax-seal"
+          id="waxSeal"
+          aria-label="Open love letter"
+        >
+
+          <span>♥</span>
+
+        </button>
+
+      </div>
+
+
+      <p class="envelope-instruction">
+        tap the heart to open ❤️
+      </p>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- MAIN CONTENT -->
+
+  <main
+    id="mainContent"
+    class="main-content"
+    aria-hidden="true"
+  >
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+      <p class="eyebrow">
+        five beautiful years of us
+      </p>
+
+
+      <h1 class="hero-title">
+
+        <span id="heroName">
+          Cutipiee
+        </span>
+
+      </h1>
+
+
+      <p
+        class="hero-message"
+        id="heroMessage"
+      >
+        Five beautiful years, countless memories,
+        countless smiles, and a love that means more
+        to me than words can ever explain.
+        Happy 5th Love Anniversary, my love. ❤️
+      </p>
+
+
+      <div class="hero-scroll-cue">
+
+        <span></span>
+
+        <p>
+          scroll down
+        </p>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- FIVE YEAR TIMELINE -->
+
+    <section class="section timeline-section">
+
+      <p class="section-eyebrow">
+        our journey
+      </p>
+
+
+      <h2 class="section-title">
+        Five years of us
+      </h2>
+
+
+      <div
+        class="timeline"
+        id="timeline"
+      ></div>
+
+    </section>
+
+
+
+    <!-- PHOTO GALLERY -->
+
+    <section class="section gallery-section">
+
+      <p class="section-eyebrow">
+        our memories
+      </p>
+
+
+      <h2 class="section-title">
+        Five years, countless memories
+      </h2>
+
+
+      <div
+        class="gallery"
+        id="gallery"
+      ></div>
+
+    </section>
+
+
+
+    <!-- LOVE LETTER -->
+
+    <section class="section letter-section">
+
+      <p class="section-eyebrow">
+        words from my heart
+      </p>
+
+
+      <h2 class="section-title">
+        A letter for you ❤️
+      </h2>
+
+
+      <div class="letter-paper">
+
+        <p
+          id="letterText"
+          class="letter-text"
+        ></p>
+
+
+        <p class="letter-sign">
+
+          —
+
+          <span id="letterFrom">
+            Akash
+          </span>
+
+        </p>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- CAKE -->
+
+    <section class="section cake-section">
+
+      <p class="section-eyebrow">
+        one more little surprise
+      </p>
+
+
+      <h2 class="section-title">
+        Make a wish for us ❤️
+      </h2>
+
+
+      <p class="cake-instruction">
+        Blow into your microphone,
+        or tap each candle.
+      </p>
+
+
+      <div class="cake-wrap">
+
+        <div
+          class="cake"
+          id="cake"
+        >
+
+
+          <!-- CANDLE 1 -->
+
+          <div
+            class="candle"
+            data-lit="true"
+          >
+
+            <span class="flame"></span>
+
+          </div>
+
+
+          <!-- CANDLE 2 -->
+
+          <div
+            class="candle"
+            data-lit="true"
+          >
+
+            <span class="flame"></span>
+
+          </div>
+
+
+          <!-- CANDLE 3 -->
+
+          <div
+            class="candle"
+            data-lit="true"
+          >
+
+            <span class="flame"></span>
+
+          </div>
+
+
+          <!-- CANDLE 4 -->
+
+          <div
+            class="candle"
+            data-lit="true"
+          >
+
+            <span class="flame"></span>
+
+          </div>
+
+
+          <!-- CANDLE 5 -->
+
+          <div
+            class="candle"
+            data-lit="true"
+          >
+
+            <span class="flame"></span>
+
+          </div>
+
+
+          <div class="cake-top"></div>
+
+          <div class="cake-drip"></div>
+
+          <div class="cake-middle"></div>
+
+          <div class="cake-plate"></div>
+
+        </div>
+
+      </div>
+
+
+      <p
+        class="cake-status"
+        id="cakeStatus"
+      >
+        5 candles left ❤️
+      </p>
+
+    </section>
+
+
+
+    <!-- COUNTDOWN -->
+
+    <section class="section countdown-section">
+
+      <p class="section-eyebrow">
+        our next chapter
+      </p>
+
+
+      <h2 class="section-title">
+        Until our next anniversary ❤️
+      </h2>
+
+
+      <p class="countdown-date">
+        28 August 2027
+      </p>
+
+
+      <div
+        class="countdown"
+        id="countdown"
+      >
+
+
+        <div class="countdown-unit">
+
+          <span id="cdDays">
+            00
+          </span>
+
+          <label>
+            days
+          </label>
+
+        </div>
+
+
+        <div class="countdown-unit">
+
+          <span id="cdHours">
+            00
+          </span>
+
+          <label>
+            hours
+          </label>
+
+        </div>
+
+
+        <div class="countdown-unit">
+
+          <span id="cdMins">
+            00
+          </span>
+
+          <label>
+            mins
+          </label>
+
+        </div>
+
+
+        <div class="countdown-unit">
+
+          <span id="cdSecs">
+            00
+          </span>
+
+          <label>
+            secs
+          </label>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+      <p>
+
+        made with five years of love,
+        just for
+
+        <span id="footerName">
+          Cutipiee
+        </span>
+
+        ❤️
+
+      </p>
+
+      <p class="footer-date">
+        28 August 2021 — 28 August 2026
+      </p>
+
+    </footer>
+
+
+  </main>
+
+
+
+  <!-- LIGHTBOX -->
+
+  <div
+    class="lightbox"
+    id="lightbox"
+  >
+
+    <button
+      class="lightbox-close"
+      id="lightboxClose"
+      aria-label="Close photo"
+    >
+      ×
+    </button>
+
+
+    <div class="lightbox-inner">
+
+      <div
+        class="lightbox-photo"
+        id="lightboxPhoto"
+      ></div>
+
+
+      <p
+        class="lightbox-caption"
+        id="lightboxCaption"
+      ></p>
+
+    </div>
+
+  </div>
+
+
+
+  <!-- JAVASCRIPT -->
+
+  <script src="config.js"></script>
+
+  <script src="script.js"></script>
+
+
+</body>
+
+</html>
